@@ -1,0 +1,12 @@
+Vehicle Holder Name: patelia aryan manojbhai
+Chalan Price: 4551
+Place: mission road nadiad
+------------------------
+Vehicle Holder Name: thakkar nandi
+Chalan Price: 4555
+Place: vallabh vidyanagar
+------------------------
+Vehicle Holder Name: some
+Chalan Price: 233
+Place: some
+------------------------
